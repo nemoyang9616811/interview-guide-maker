@@ -8,7 +8,7 @@
 
 **把仓库网址发给你的 Agent，加一句「装一下」就行**（WorkBuddy、Claude Code、Cursor、Codex 等支持 Skill 的 Agent 均可）：
 
-> 帮我装一下这个 skill：https://github.com/<你的GitHub用户名>/interview-guide-maker
+> 帮我装一下这个 skill：https://github.com/nemoyang9616811/interview-guide-maker
 
 本仓库**根目录就是一个符合 [Agent Skills 规范](https://agentskills.io/specification) 的完整 skill**（`SKILL.md` + `scripts/` + `references/`），Agent 会自己拉取并放进它的 skills 目录；实测 `npx skills add . --list` 可识别为 `interview-guide-maker` 一个 skill。
 
