@@ -15,10 +15,10 @@
 命令行方式（可选，需 Node.js 18+）：
 
 ```bash
-npx skills add <你的GitHub用户名>/interview-guide-maker --skill interview-guide-maker -g -y
+npx skills add nemoyang9616811/interview-guide-maker --skill interview-guide-maker -g -y
 ```
 
-> **发布前请把 `<你的GitHub用户名>/interview-guide-maker` 替换为实际地址**，并建议把 GitHub 仓库命名为 `interview-guide-maker`（与 frontmatter 的 `name` 一致）。
+> 仓库地址为 `https://github.com/nemoyang9616811/interview-guide-maker`，仓库名与 frontmatter 的 `name` 一致。
 >
 > 各平台目录、手动兜底、验证与卸载见 [INSTALL.md](INSTALL.md)。
 

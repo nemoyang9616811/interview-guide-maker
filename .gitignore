@@ -1,0 +1,26 @@
+# 历史备份（可能含未脱敏内容，禁止提交）
+SKILL.md.backup-*
+references/*.backup-*
+*.backup-*
+
+# 打包产物
+dist/
+*.zip
+
+# 生成的文档与临时输出
+*.docx
+output/
+*.pyc
+__pycache__/
+
+# fork 后自用的个人素材（简历、经历资料等）
+profile*.md
+resume*.md
+personal/
+private/
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
